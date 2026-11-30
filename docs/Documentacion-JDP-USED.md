@@ -696,10 +696,10 @@ El usuario enjaulado gestiona el contenido del servidor web con con acceso limit
 `sudo groupadd sftusers`
 
 **Creacion del Usuario enjaulado**
-`sudo useradd -g www-data -G sftpusers -m -d /var/www/nombreusuario enjaulado1`
+`sudo useradd -g www-data -G sftpusers -m -d /var/www/nombreusuario nombreusuario`
 
 **Cambio de Contraseña**
-`sudo passwd enjaulado1`
+`sudo passwd nombreusuario`
 
 **Cambiar de Propietario el Directorio**
 `sudo chown root:root /var/www/nombreusuario`
@@ -708,21 +708,18 @@ El usuario enjaulado gestiona el contenido del servidor web con con acceso limit
 `sudo chmod 555 /var/www/nombreusuario`
 
 **Creacion de la Capeta httpdocs**
-`sudo mkdir /var/www/enjaulado1/httpdocs`
+`sudo mkdir /var/www/nombreusuario/httpdocs`
 
 **Cambiar Permisos de la Capeta httpdocs**
-`sudo chmod 2775 -R /var/www/enjaulado1/httpdocs`
+`sudo chmod 2775 -R /var/www/nombreusuario/httpdocs`
 
 **Cambiar Propietario de la Capeta httpdocs**
-`sudo chown enjaulado1:www-data -R /var/www/enjaulado1/httpdocs`
-
-**Cambiar Propietario de la Capeta httpdocs**
-`sudo chown enjaulado1:www-data -R /var/www/enjaulado1/httpdocs`
+`sudo chown nombreusuario:www-data -R /var/www/nombreusuario/httpdocs`
 
 **Cambiar Archivo Configuracion**
 `sudo nano /etc/ssh/sshd_config`
 
-buscar y comentar linea `Subsystem sftp /usr/ñib/openssh/sftp-server` 
+buscar y comentar linea `Subsystem sftp /usr/lib/openssh/sftp-server` 
 Agregar
 ```bash
 Subsystem sftp internal -sftp
