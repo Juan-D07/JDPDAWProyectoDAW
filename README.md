@@ -21,7 +21,7 @@ Iniciar el servidor de desarrollo de PHP:
 Una vez iniciado el servidor:
 
 Abrir un navegador web.
-`Acceder a http://localhost:8000.`
+`Acceder a http://localhost:8000/JDPDAWProyectoDAW.`
 Visualiza las tareas
 ## 5. Estructura del proyecto
 
@@ -35,7 +35,7 @@ JDPDAWProyectoDAW/
 ```
 
 ## 6. Funcionalidades
-- Visulizar trabajos
+- Visualizar trabajos
 
 ## 7. Contribuciones
 Las contribuciones son bienvenidas. Para colaborar, se recomienda:
